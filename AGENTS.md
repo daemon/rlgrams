@@ -65,12 +65,12 @@ class MyGenericClass[T]:  # generic class syntax
                 raise ValueError(f"Invalid item: {item}")
         
         try:
-            if y := my_method(item):  # walrus operator
+            if y := my_method(item):  # walrus operator allowed
                 ...
         except Exception as e:
             ...
 
-    def my_third_method(self, items: list[T]) -> None:  # new container type hinting syntax
+    def my_third_method(self, items: list[int]) -> None:  # new container type hinting syntax preferred
         ...
 ```
 
